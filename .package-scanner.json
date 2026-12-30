@@ -1,0 +1,4 @@
+{
+  "$schema": "https://www.package-scanner.dev/schemas/project.json",
+  "project": "webdev/current-gravity"
+}
